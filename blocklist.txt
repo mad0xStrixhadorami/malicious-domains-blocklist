@@ -1,5 +1,5 @@
 # Malicious domains blocklist
-# Entries: 7340
+# Entries: 7341
 0.0.0.0 000000sunrise321836.godaddysites.com
 0.0.0.0 00387sfyrukkuyuyfygfmank85387sfyruk5387sfyrukkuyuyfygfmank8538.weeblysite.com
 0.0.0.0 00e42-m2e-zd9r-c7nwu-19-11-2026-aa.pages.dev
@@ -202,6 +202,7 @@
 0.0.0.0 2svrt-tfy-zhe0-q32yi-10-10-2026-aa.pages.dev
 0.0.0.0 2t1vd-hgg-qs3w-7nh86-05122026-hh.pages.dev
 0.0.0.0 2totp-84x-4vbj-3qu9g-07-09-2026-hh.pages.dev
+0.0.0.0 2u.pw
 0.0.0.0 2u19d-hhl-bmem-2gl0a-30-09-2026-aa.pages.dev
 0.0.0.0 2vprbx10000user0nline.blogspot.com
 0.0.0.0 2vsed-p6z-xf0k-qokok-06-10-2026-hh.pages.dev

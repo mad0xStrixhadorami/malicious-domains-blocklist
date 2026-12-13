@@ -1,9 +1,10 @@
 # Malicious domains blocklist
-# Entries: 9290
+# Entries: 9375
 0.0.0.0 000000sunrise321836.godaddysites.com
 0.0.0.0 00387sfyrukkuyuyfygfmank85387sfyruk5387sfyrukkuyuyfygfmank8538.weeblysite.com
 0.0.0.0 00547860874-8yqg9yis-tghzcqzq9yx5-08964698889.pages.dev
 0.0.0.0 006c9-h6o-y3ka-yjwsr-09122026-aa.pages.dev
+0.0.0.0 00b8w-7z2-r33m-mve2x-12122026-aa.pages.dev
 0.0.0.0 00e42-m2e-zd9r-c7nwu-19-11-2026-aa.pages.dev
 0.0.0.0 00f2v-fss-wkvu-4557k-01122026-aa.pages.dev
 0.0.0.0 00rtg-yn2-8nw4-ii2r9-09122026-aa.pages.dev
@@ -69,6 +70,7 @@
 0.0.0.0 0mjd3-lwn-0mau-2nd2o-01122026-aa.pages.dev
 0.0.0.0 0mxw9-vvs-cbq2-iw7nt-27-09-2026-hh.pages.dev
 0.0.0.0 0myl5-2zt-5sy0-jlss3-10-11-2026-aa.pages.dev
+0.0.0.0 0n13i-vyo-q2y3-gh05y-01122026-aa.pages.dev
 0.0.0.0 0n48w-p4s-tp1v-mnwhs-09122026-aa.pages.dev
 0.0.0.0 0nebj-oem-dzac-7tcmh-09122026-aa.pages.dev
 0.0.0.0 0ohga-m8k-xf3i-gvo07-06-10-2026-hh.pages.dev
@@ -125,6 +127,7 @@
 0.0.0.0 1555206046-cjccsrq88m2-fxsh0phbbf-ltyuvg9tby1.pages.dev
 0.0.0.0 1561866119-27041916-z4orxgua-bmwjpnkc.pages.dev
 0.0.0.0 1577668364-jmhdtqoxn-775894855-745223910016-odrnohbcxwo.pages.dev
+0.0.0.0 17096209.cc
 0.0.0.0 176160338524-72ko8qg18pqd-u8kf9p2-752947748.pages.dev
 0.0.0.0 19035160784-bm7olzefw9-02av5pb00pgy-0293972408.pages.dev
 0.0.0.0 1919222a.spx0.workers.dev
@@ -170,6 +173,7 @@
 0.0.0.0 1wgen-785-kgmd-oh9ec-01-11-2026-aa.pages.dev
 0.0.0.0 1wp9h-ouu-xoq6-d2693-09122026-aa.pages.dev
 0.0.0.0 1wvim-wmi-ziva-0ecxv-03-10-2026-aa.pages.dev
+0.0.0.0 1x438-n5r-nscz-1nn17-04122026-aa.pages.dev
 0.0.0.0 1x5bs-7f9-91rh-4bcl2-09-10-2026-hh.pages.dev
 0.0.0.0 1x9do-1d4-xfwf-trnr2-02122026-aa.pages.dev
 0.0.0.0 1xe7x-92n-fl89-0w1l1-06-11-2026-aa.pages.dev
@@ -369,6 +373,7 @@
 0.0.0.0 417941914-409452105-026580357-39378019.pages.dev
 0.0.0.0 41sg3-ihb-7gba-b1w6k-29-09-2026-aa.pages.dev
 0.0.0.0 4237492145-cqbzknu-1760631-3446229.pages.dev
+0.0.0.0 42c7-1c3e-coinbase-listing-solana.pages.dev
 0.0.0.0 42zdy-2po-cxvd-xzkx4-27-09-2026-hh.pages.dev
 0.0.0.0 434162210168-hc3ou2hba-ajycdowqsnmb-y7fv8vx3ukcl-bfmuroerk.pages.dev
 0.0.0.0 43858210-ucyrekldhr-ec84y83y-ltsvxekx.pages.dev
@@ -733,6 +738,7 @@
 0.0.0.0 8xv5s-ft5-cyou-g77aw-27-09-2026-hh.pages.dev
 0.0.0.0 8ydyx-6p1-mrid-tj8o4-11122026-aa.pages.dev
 0.0.0.0 8yxgf-8mr-9akg-i0ytc-02-10-2026-aa.pages.dev
+0.0.0.0 9-205-255-27.cprapid.com
 0.0.0.0 908.vip.utohuut.icu
 0.0.0.0 91hzw-xbh-nudt-nqnbj-09122026-aa.pages.dev
 0.0.0.0 929374017996-mviip2j3-736370472289-dzsmluikjua.pages.dev
@@ -824,6 +830,7 @@
 0.0.0.0 a-apple7.xyz
 0.0.0.0 a-apple9.xyz
 0.0.0.0 a-clone.netlify.app
+0.0.0.0 a-main.mcardlek450.workers.dev
 0.0.0.0 a08tei4c2bd5-2v4bm59m0u-rtwtgyycc-dymlzdfcrojl-zcahkalotk.pages.dev
 0.0.0.0 a16d7-m5o-4vzg-ifjem-09122026-aa.pages.dev
 0.0.0.0 a2cza-4t8-rn0w-wh05k-16-11-2026-aa.pages.dev
@@ -1067,6 +1074,7 @@
 0.0.0.0 apps-suitecdn.systeme.io
 0.0.0.0 apps-talktalk-co-uk-appsuite.framer.ai
 0.0.0.0 apps-trezor-io.pages.dev
+0.0.0.0 appsupportledger-live-logincdnus.vercel.app
 0.0.0.0 aprobacion.github.io
 0.0.0.0 aq0eg-8sq-q1u1-xb0hc-02-10-2026-aa.pages.dev
 0.0.0.0 aq1yk-4bfrut-k64px-u0pz3.pages.dev
@@ -1082,6 +1090,7 @@
 0.0.0.0 ar3it-5.alanachampagne614336gw2bt4xa.workers.dev
 0.0.0.0 arabulucukamu.org
 0.0.0.0 aramex.a-track-au.com
+0.0.0.0 aramex.b-track-au.com
 0.0.0.0 aramex.c-track-au.com
 0.0.0.0 aramex.d-track-au.com
 0.0.0.0 aramex.dispatchqq.com
@@ -1114,6 +1123,7 @@
 0.0.0.0 aramex.qy-track-au.com
 0.0.0.0 aramex.r-track-au.com
 0.0.0.0 aramex.s-track-au.com
+0.0.0.0 aramex.v-track-au.com
 0.0.0.0 aramex.wa-track-au.com
 0.0.0.0 aramex.wd-track-au.com
 0.0.0.0 aramex.we-track-au.com
@@ -1166,12 +1176,14 @@
 0.0.0.0 att-101447-104689.square.site
 0.0.0.0 att-103161-109671.square.site
 0.0.0.0 att-103444-106506.square.site
+0.0.0.0 att-103448-103909.square.site
 0.0.0.0 att-103830-104993.square.site
 0.0.0.0 att-106724-106104.square.site
 0.0.0.0 att-106856-109469.square.site
 0.0.0.0 att-1079.weeblysite.com
 0.0.0.0 att-bellsouth-verifier-sign-in-eb91ed.webflow.io
 0.0.0.0 att-bonus.com.mx
+0.0.0.0 att-currently-10-09-2025.weeblysite.com
 0.0.0.0 att-currntly-02-04-25.weeblysite.com
 0.0.0.0 att-customer-service-number.blogspot.com
 0.0.0.0 att-mail-107819.weeblysite.com
@@ -1461,6 +1473,7 @@
 0.0.0.0 bravorquazenthis-xelplendralis-zunmorvex-qeldrion.pages.dev
 0.0.0.0 bravorquendralis-morplazexanthium-zunqelvath-nexdral.pages.dev
 0.0.0.0 bravorquenthis-xelmoradralium-quazplendorius-zunvexath.pages.dev
+0.0.0.0 bravorzundralis-xelquendravex-morplazenthis-qelvath.pages.dev
 0.0.0.0 bravplavxelmorquanthium-zunqeldral-nexorith.pages.dev
 0.0.0.0 bravplazunquendrix-xelmorath-qelnexium.pages.dev
 0.0.0.0 bravplundravix-zunmorquenthis-xelqorath-nexdral.pages.dev
@@ -1597,6 +1610,7 @@
 0.0.0.0 c8estelar.github.io
 0.0.0.0 c8fgh-529-dgr0-3ob3c-03-10-2026-aa.pages.dev
 0.0.0.0 c8nufb3tm-vrmhtzhbikby-701151737883-iioyegzgsy.pages.dev
+0.0.0.0 c92mc-p91-i1pd-jjogv-12122026-aa.pages.dev
 0.0.0.0 c9qbn-cn1-vsxs-k19aa-06-10-2026-aa.pages.dev
 0.0.0.0 cadmin.krakenexg.cc
 0.0.0.0 cagent.krakenexg.cc
@@ -1641,10 +1655,12 @@
 0.0.0.0 ce81i-emh-68l5-t2h8n-09122026-aa.pages.dev
 0.0.0.0 ce83-4c29-5133-c0inbase-list.pages.dev
 0.0.0.0 ceastier43-bloxiej-9283jinnyahe.pages.dev
+0.0.0.0 cebcero.lat
 0.0.0.0 cemcy-c66-rcy0-mx4z3-07-10-2026-hh.pages.dev
 0.0.0.0 cemo-pixel.github.io
 0.0.0.0 center-supp0012935324.pages.dev
 0.0.0.0 centperm.wasmer.app
+0.0.0.0 cerboti.click
 0.0.0.0 cerboti.sbs
 0.0.0.0 cerboti.top
 0.0.0.0 ceroaeroi.help
@@ -1656,6 +1672,8 @@
 0.0.0.0 cerosop.sbs
 0.0.0.0 cerozai.lol
 0.0.0.0 cerposi.cfd
+0.0.0.0 cersop.help
+0.0.0.0 certification-lucid-93c8.s2485098.workers.dev
 0.0.0.0 certifying-capability-4a3f.s2470-9b6.workers.dev
 0.0.0.0 certifying-eligibility-5bda.s2470-9b6.workers.dev
 0.0.0.0 certifying-expertise-615d.s2471-c7b.workers.dev
@@ -1676,7 +1694,9 @@
 0.0.0.0 cewode.click
 0.0.0.0 cf.780411.xyz
 0.0.0.0 cf751874.tw1.ru
+0.0.0.0 cff9-9cc6-coinbase-listing-evm.pages.dev
 0.0.0.0 cg643154.tw1.ru
+0.0.0.0 cgk02-070-mrzp-xnef3-12122026-aa.pages.dev
 0.0.0.0 chahinekallouch30-bot.github.io
 0.0.0.0 chanbomaydi-63746.vercel.app
 0.0.0.0 chandrashekarayya.github.io
@@ -1740,6 +1760,7 @@
 0.0.0.0 clyativityblocks.pages.dev
 0.0.0.0 clyed-pem-2dik-gw5ul-19-10-2026-aa.pages.dev
 0.0.0.0 clyxy-fe2-75iu-4zw7k-11122026-aa.pages.dev
+0.0.0.0 cn.7uh4qt7q2cdu.com
 0.0.0.0 cn.mebtx73.com
 0.0.0.0 cock-oliot-f46c1.netlify.app
 0.0.0.0 coensqaurelogin.gitbook.io
@@ -1933,6 +1954,7 @@
 0.0.0.0 danapending10jtkonfirmasiskrg.pages.dev
 0.0.0.0 dank1ngzzz.github.io
 0.0.0.0 dappmainnet-bjr.pages.dev
+0.0.0.0 dappsolmainnet.pages.dev
 0.0.0.0 daqfaro-mpt-zulqeni-r7d5ka86.pages.dev
 0.0.0.0 daqfaro-mpt-zunqeli-r6x8ka54.pages.dev
 0.0.0.0 daqfeli-mpt-vazqoro-p4d8ka91.pages.dev
@@ -1953,6 +1975,7 @@
 0.0.0.0 darpansandeshovhal.github.io
 0.0.0.0 darreiruye.channel
 0.0.0.0 dashboard-authg.historicos.cl
+0.0.0.0 dashboard-start-trzor-io.pages.dev
 0.0.0.0 data-hub-7vrq.p-e1ot52t8.workers.dev
 0.0.0.0 data-nine-azure.vercel.app
 0.0.0.0 data-synchronization.vercel.app
@@ -2043,6 +2066,7 @@
 0.0.0.0 deepul-png.github.io
 0.0.0.0 defend-advise-sx50965.pages.dev
 0.0.0.0 defendid.us
+0.0.0.0 dehoofdzaak.eu
 0.0.0.0 delicate-night-63ee.s-ramosmark3.workers.dev
 0.0.0.0 delightful-lollipop-f3fcad.netlify.app
 0.0.0.0 deltawaa.blogspot.com
@@ -2107,7 +2131,9 @@
 0.0.0.0 dierdre45-capital-us.pages.dev
 0.0.0.0 digital-leger-login.pages.dev
 0.0.0.0 digitalgift.criticalsatellites.com
+0.0.0.0 digitalprogram.site
 0.0.0.0 digitalsphere-llc.com
+0.0.0.0 dijitaldenizmobll.vercel.app
 0.0.0.0 diluxem.shop
 0.0.0.0 dingng10001.top
 0.0.0.0 dipak1819.github.io
@@ -2117,6 +2143,7 @@
 0.0.0.0 discordll.github.io
 0.0.0.0 discorduauth.netlify.app
 0.0.0.0 discover-en-ledglivee.pages.dev
+0.0.0.0 discover-live-dekstop.pages.dev
 0.0.0.0 discover-verify.pages.dev
 0.0.0.0 disputation-premise-3e44.s4525.workers.dev
 0.0.0.0 divine-shadow-a3a3.anthony-thomaswade1.workers.dev
@@ -2171,6 +2198,7 @@
 0.0.0.0 dorkelo-kelmari-zulvuko-5sr.pages.dev
 0.0.0.0 dorkelo-mavzuko-rulvani.pages.dev
 0.0.0.0 dorkelo-rulzani-kavmuko.pages.dev
+0.0.0.0 dorkelo-velzani-mavkori.pages.dev
 0.0.0.0 dorkelo-zavkari-kervmori.pages.dev
 0.0.0.0 dorkelo-zermuko-kavdari.pages.dev
 0.0.0.0 dorkumo-kelzari-zavmelo-cu.pages.dev
@@ -2188,6 +2216,7 @@
 0.0.0.0 dormuko-zavmero-ravzelo.pages.dev
 0.0.0.0 doucuments.sbs
 0.0.0.0 dow-nload-ledger-live--doc.typedream.app
+0.0.0.0 down.krakenexg.cc
 0.0.0.0 download.vegatrd.asia
 0.0.0.0 download.vegatrd.cc
 0.0.0.0 download.vegatrd.online
@@ -2239,6 +2268,7 @@
 0.0.0.0 drimvord-biz-flaskon-grenteli.pages.dev
 0.0.0.0 drimvost-biz-plandrel-kurvash.pages.dev
 0.0.0.0 drimvost-biz-trandbash-yuleli.pages.dev
+0.0.0.0 drive-file-vk6d.craigs-newsletter-6eaeef.workers.dev
 0.0.0.0 drivost-bizz-nelquar-bromtex.pages.dev
 0.0.0.0 dronbatelo.com
 0.0.0.0 dropfast.dev
@@ -2484,6 +2514,7 @@
 0.0.0.0 facebook-5645464.blogspot.com
 0.0.0.0 facebook-9.blogspot.com
 0.0.0.0 facebook-account-login-page.blogspot.com
+0.0.0.0 facebook-account-manager.blogspot.com
 0.0.0.0 facebook-alpha.blogspot.com
 0.0.0.0 facebook-ana.blogspot.com
 0.0.0.0 facebook-astuces-news.blogspot.com
@@ -2595,6 +2626,7 @@
 0.0.0.0 facebooktechnicalsupportnumber123.blogspot.com
 0.0.0.0 facebookuserlogin.blogspot.com
 0.0.0.0 facebookverifyyouraccount.blogspot.com
+0.0.0.0 facebookweb18.blogspot.com
 0.0.0.0 faceboooks.com.vn
 0.0.0.0 faceebook.blogspot.com
 0.0.0.0 faizan-yasin.github.io
@@ -2614,6 +2646,7 @@
 0.0.0.0 famofcfallxd.serv00.net
 0.0.0.0 fancy-beijinho-ae9f08.netlify.app
 0.0.0.0 fanpage-case.vercel.app
+0.0.0.0 faq-ledger-logiin.typedream.app
 0.0.0.0 faq-upheld-ios.square.site
 0.0.0.0 fast-drop.pages.dev
 0.0.0.0 fast-messages-241919.framer.app
@@ -2638,6 +2671,7 @@
 0.0.0.0 ff31w-s9x-rbml-fldbb-06-10-2026-hh.pages.dev
 0.0.0.0 ffrecharge.solunastar.com
 0.0.0.0 ffrecharge.starriftgm.com
+0.0.0.0 fghjk-7d8.pages.dev
 0.0.0.0 fgijidj.weebly.com
 0.0.0.0 fgpfu-k6t-z2j0-qd148-01122026-aa.pages.dev
 0.0.0.0 fi0rn-2tk-vtrf-twzot-06-11-2026-aa.pages.dev
@@ -2706,6 +2740,7 @@
 0.0.0.0 foster-relief-w8sc37v.pages.dev
 0.0.0.0 fotocolombo.icu
 0.0.0.0 fpdl9-r05-k3l2-qlkzg-02122026-hh.pages.dev
+0.0.0.0 fpeoh-8qv-mv68-6fzis-12122026-aa.pages.dev
 0.0.0.0 fpzpy-zl6-otb1-390fs-11-10-2026-aa.pages.dev
 0.0.0.0 fq3jj-3ez-6061-5b7xw-09122026-aa.pages.dev
 0.0.0.0 fqe4t-4o3-4uw6-7kl3s-01122026-aa.pages.dev
@@ -2726,6 +2761,7 @@
 0.0.0.0 frolicking-fox-af13b9.netlify.app
 0.0.0.0 frontend.ticketnexus.com.br
 0.0.0.0 frontier-ledger-ajh.pages.dev
+0.0.0.0 frostaltd.ru
 0.0.0.0 frvrh448.info
 0.0.0.0 fs0v8z0-am06e0baw-rd0pv43-karwm8lyyl.pages.dev
 0.0.0.0 fs4kl-9u9-egx1-k5c6b-03-10-2026-hh.pages.dev
@@ -2772,6 +2808,7 @@
 0.0.0.0 g4y80-u0r-jgw9-4s3cd-08-11-2026-aa.pages.dev
 0.0.0.0 g5.lu
 0.0.0.0 g5008-zme-ddpt-kt9wh-29-10-2026-aa.pages.dev
+0.0.0.0 g5wwa-jgt-23d6-o9mmh-12122026-aa.pages.dev
 0.0.0.0 g7e29-zow-6vzo-lcfwl-08-10-2026-hh.pages.dev
 0.0.0.0 g7inu-vou-r96q-i72y3-02122026-aa.pages.dev
 0.0.0.0 g8lui-wcb-37o7-m7yax-11-10-2026-hh.pages.dev
@@ -3091,6 +3128,7 @@
 0.0.0.0 huqxs-hqbv-6r1l.467908b25f25758e1432524e.workers.dev
 0.0.0.0 hv1nq-ejh-dmm9-33szw-18-11-2026-aa.pages.dev
 0.0.0.0 hvulj-p0j-nc3w-2escg-09122026-aa.pages.dev
+0.0.0.0 hwqzqmeh.a2hosted.com
 0.0.0.0 hx4j6.vercel.app
 0.0.0.0 hxeco-jdg-548f-yt0kn-21-10-2026-aa.pages.dev
 0.0.0.0 hy67l-9zj-bjok-pb0tc-08122026-aa.pages.dev
@@ -3243,6 +3281,7 @@
 0.0.0.0 imtokendly.top
 0.0.0.0 imtokun.cc
 0.0.0.0 imtolken.biz
+0.0.0.0 imtolken.lol
 0.0.0.0 imttokenn.cc
 0.0.0.0 in-o42wg65jk8982-sjnn233.surge.sh
 0.0.0.0 inb0q-ixt-bd77-7jwjy-08122026-aa.pages.dev
@@ -3274,6 +3313,7 @@
 0.0.0.0 infoundianshopee17.blogspot.com
 0.0.0.0 infoundianshopee98.blogspot.com
 0.0.0.0 ingprsonasvrtal.netlify.app
+0.0.0.0 ingresaloya2003.freepage.cc
 0.0.0.0 ingresar-ahora-cancelar.lxi.be
 0.0.0.0 ingrese.nuevasoli.site
 0.0.0.0 iniciar266.freepage.cc
@@ -3348,6 +3388,7 @@
 0.0.0.0 insurace-rate.net
 0.0.0.0 insurance-dev.codeandcanvas.io
 0.0.0.0 intellectual-expectations-212329.framer.app
+0.0.0.0 interbank.it-support-desk.com
 0.0.0.0 interbank.logincorporate.com
 0.0.0.0 intercompare-profiles-b423.s3360.workers.dev
 0.0.0.0 interesting-transportation-903339.framer.app
@@ -3458,6 +3499,7 @@
 0.0.0.0 jiej.square.site
 0.0.0.0 jiji-customer-ledger.pages.dev
 0.0.0.0 jin8q-b5w-k21q-ka60q-10-11-2026-aa.pages.dev
+0.0.0.0 jj-facebook.blogspot.com
 0.0.0.0 jjb1.19506jjb.com
 0.0.0.0 jjpdhff-jqtqzbke-asnperqjms-dyonrgy.pages.dev
 0.0.0.0 jkufx-2ys-j7z9-vmal9-07122026-aa.pages.dev
@@ -3524,6 +3566,7 @@
 0.0.0.0 k6srn-0w8-k22f-nnh7n-17-11-2026-aa.pages.dev
 0.0.0.0 k9u8n-edu-bcnt-yd3fg-09-11-2026-aa.pages.dev
 0.0.0.0 kabar-satwa.akucahkerjo.de
+0.0.0.0 kahlvisinary.vercel.app
 0.0.0.0 kahraman.de
 0.0.0.0 kaiduweb.xtreamtv.online
 0.0.0.0 kaiff786.github.io
@@ -3905,6 +3948,7 @@
 0.0.0.0 ledfer-desktop.pages.dev
 0.0.0.0 ledgar-desktop.pages.dev
 0.0.0.0 ledger-dan.pages.dev
+0.0.0.0 ledger-dsktop-live.pages.dev
 0.0.0.0 ledger-e16.pages.dev
 0.0.0.0 ledger-fictional-demo.pages.dev
 0.0.0.0 ledger-invoice.pages.dev
@@ -3928,6 +3972,7 @@
 0.0.0.0 ledgrr-strt-auth-io.square.site
 0.0.0.0 ledzer-live.square.site
 0.0.0.0 leedger-live-desktop.pages.dev
+0.0.0.0 legacy603.github.io
 0.0.0.0 legal-org-docs.d2mqddsv0wxgy0.amplifyapp.com
 0.0.0.0 legger-login-en.wasmer.app
 0.0.0.0 legre-logon-useng.pages.dev
@@ -3954,6 +3999,7 @@
 0.0.0.0 lhtct-5uy-01p8-5ahzj-12-10-2026-hh.pages.dev
 0.0.0.0 lhttps-www--roblox.com
 0.0.0.0 li7181mq10-mk3xhfasxrp-329699144-5k3h8fe54uw.pages.dev
+0.0.0.0 lidger-desktop.pages.dev
 0.0.0.0 lighthearted-banoffee-8c77d0.netlify.app
 0.0.0.0 lighthouse.traxx.top
 0.0.0.0 lijtgfx3w2-35047934-uc5ydg63b-pmaeyqwh.pages.dev
@@ -4027,6 +4073,7 @@
 0.0.0.0 lokeshgoud15.github.io
 0.0.0.0 lootboxzone-design.github.io
 0.0.0.0 loquacious-marshmallow-dc3845.netlify.app
+0.0.0.0 loquacious-sprinkles-a03acc.netlify.app
 0.0.0.0 lorkavi-zemzumo-davmero.pages.dev
 0.0.0.0 lorkelo-vemzari-kavmuko.pages.dev
 0.0.0.0 lormelo-davvuko-vazmero.pages.dev
@@ -4091,6 +4138,7 @@
 0.0.0.0 m.105666555.com
 0.0.0.0 m.1086ppp.com
 0.0.0.0 m.1086ss.com
+0.0.0.0 m.10959.cc
 0.0.0.0 m.2258abc.com
 0.0.0.0 m.3011663.com
 0.0.0.0 m.accounts.bumbudapurkita.com
@@ -4299,6 +4347,7 @@
 0.0.0.0 mbpslb6fbm-ulvashentri-com.s22.hostcreators.sk
 0.0.0.0 mcc4r-mn9-3ztw-t4wfe-09122026-aa.pages.dev
 0.0.0.0 mccs.org.sg
+0.0.0.0 mclarencar.ebaymclaren-austin.eventshouse.app
 0.0.0.0 mclarenf1car.ebaymclaren-austin.eventshouse.app
 0.0.0.0 mczxg-lhd-rmi0-lu6z5-10122026-aa.pages.dev
 0.0.0.0 md29l-yz5-8nz2-mgzr8-06-11-2026-aa.pages.dev
@@ -4483,6 +4532,7 @@
 0.0.0.0 midas-xcv.eventzones.de
 0.0.0.0 midas-xgame.eventzones.de
 0.0.0.0 midasbuy-event-reward-news.cc.cd
+0.0.0.0 midasbuy-official-event-news.cc.cd
 0.0.0.0 midasnews-taiwan.topup-center.com
 0.0.0.0 midasnews-taiwan.topup-mobiles.com
 0.0.0.0 midasnews-tw.topup-center.com
@@ -4613,6 +4663,7 @@
 0.0.0.0 muhammad-rehan-afzal.github.io
 0.0.0.0 multi-factor.link
 0.0.0.0 multysensegroup.com
+0.0.0.0 mulutat-app.netlify.app
 0.0.0.0 murkavi-kelmari-zavzumo.pages.dev
 0.0.0.0 murkavi-zemloro-ravzelo.pages.dev
 0.0.0.0 murkelo-davzumo-velkavi-40n.pages.dev
@@ -4693,6 +4744,7 @@
 0.0.0.0 mydpd.qrlyt.help
 0.0.0.0 mydpd.smwes.top
 0.0.0.0 mydpd.tcpea.help
+0.0.0.0 mydpd.tuzvc.xyz
 0.0.0.0 mydpd.wkebv.xyz
 0.0.0.0 mydpd.wsfkp.help
 0.0.0.0 mydpd.ytfls.xyz
@@ -4712,6 +4764,7 @@
 0.0.0.0 myrbxgen.netlify.app
 0.0.0.0 myrecoverids.help
 0.0.0.0 myrecoveryds.help
+0.0.0.0 myselfsouvik.github.io
 0.0.0.0 myspectrumuserupdate.weeblysite.com
 0.0.0.0 mywhqtsapp.blogspot.com
 0.0.0.0 myxfinittycomcast.square.site
@@ -4978,6 +5031,7 @@
 0.0.0.0 odd-mouse-5ffe.friedrichreuben133k4r6.workers.dev
 0.0.0.0 odlp2-gyp-yqmb-s166p-07-09-2026-hh.pages.dev
 0.0.0.0 offerup-data-verification9847829381.com
+0.0.0.0 officce365.lk-fa1.workers.dev
 0.0.0.0 official-good.mymidasbuy.cc.cd
 0.0.0.0 official-ledger-com.wasmer.app
 0.0.0.0 official-live-ledger.wasmer.app
@@ -5077,6 +5131,7 @@
 0.0.0.0 p6d6x-eqm-0mzw-3167t-02122026-aa.pages.dev
 0.0.0.0 p6r2b-fow-fg9l-clydv-23-09-2026-hh.pages.dev
 0.0.0.0 p758q-ba9-ts1t-l78eo-08122026-aa.pages.dev
+0.0.0.0 p77so-kl6-glbu-fl2wb-06122026-aa.pages.dev
 0.0.0.0 p7f93-hfo-i8zc-bc8g0-06-10-2026-hh.pages.dev
 0.0.0.0 p82vb-9w2-xv2p-6zmyw-26-09-2026-hh.pages.dev
 0.0.0.0 p8hkd-bnh-slto-4306i-02-10-2026-aa.pages.dev
@@ -5358,6 +5413,7 @@
 0.0.0.0 qelmorplazenthis-zundravexorium-bravquandral-xelvath.pages.dev
 0.0.0.0 qelmorvexandrium-nexplazenthis-zunbravolix-xeldrath.pages.dev
 0.0.0.0 qelmorzentharius-vexplunolarium-drazquendrix-bravexorith.pages.dev
+0.0.0.0 qelplavexandrium-zunbravolenthis-morquazix-nexthor.pages.dev
 0.0.0.0 qelplavmorbravzunium-xelnexandral-dorith.pages.dev
 0.0.0.0 qelplavxunbravath-morzendrix-nexquorium.pages.dev
 0.0.0.0 qelplavzunenthis-bravmorxandral-nexvium.pages.dev
@@ -5562,6 +5618,7 @@
 0.0.0.0 ravmuko-kelzari-zorvani.pages.dev
 0.0.0.0 ravmuko-zeldari-korzavi.pages.dev
 0.0.0.0 ravmuko-zulvani-kelmelo.pages.dev
+0.0.0.0 ravquro-kxt-belorai-a4x7dw81.pages.dev
 0.0.0.0 ravzani-kavmero-zorkumo.pages.dev
 0.0.0.0 ravzani-zulvori-kelmuko.pages.dev
 0.0.0.0 ravzari-dolmero-kuzlavi.pages.dev
@@ -5933,6 +5990,7 @@
 0.0.0.0 security-server-stat-t5co.bolt.host
 0.0.0.0 security-server-stat-vzqx.bolt.host
 0.0.0.0 securityawareness.cc
+0.0.0.0 see-ledger-live.pages.dev
 0.0.0.0 sehj1-o67-ssv6-0hk3s-07-09-2026-hh.pages.dev
 0.0.0.0 selliue-3ae-12.odakeegan74330j2.workers.dev
 0.0.0.0 selliue-3ae-16.odakeegan74330j2.workers.dev
@@ -6140,6 +6198,7 @@
 0.0.0.0 snhobbies.com
 0.0.0.0 snnl9-1am-xryw-1crj9-07-10-2026-aa.pages.dev
 0.0.0.0 snnme-y1r-75qg-r1h09-06-10-2026-hh.pages.dev
+0.0.0.0 snowy-fire-cb62.mamsmytniur.workers.dev
 0.0.0.0 sociedadelivre.receberdevolucao.workers.dev
 0.0.0.0 socorroandrolio-byte.github.io
 0.0.0.0 softicking-cashata-c7fae3.netlify.app
@@ -6251,6 +6310,7 @@
 0.0.0.0 sp1ct10-nelva-biz-zurko-temvi.pages.dev
 0.0.0.0 sp1ct10-nurval-biz-rumzo-kelri-ab2.pages.dev
 0.0.0.0 sp1ct10-nurvek-biz-telzo-qemri.pages.dev
+0.0.0.0 sp1ct10-pavlek-biz-zurmi-kento.pages.dev
 0.0.0.0 sp1ct10-pavrek-biz-vumqo-zavti-ang.pages.dev
 0.0.0.0 sp1ct10-pavval-biz-nelqo-zemri.pages.dev
 0.0.0.0 sp1ct10-purval-biz-lumri-qento.pages.dev
@@ -6282,6 +6342,8 @@
 0.0.0.0 sp21ct-pavok-biz-melu-raku.pages.dev
 0.0.0.0 sp21ct-pelok-biz-ranu-zemi.pages.dev
 0.0.0.0 sp21ct-zorvi-biz-paku-melu.pages.dev
+0.0.0.0 sp22ct-kelak-biz-pazo-meni.pages.dev
+0.0.0.0 sp22ct-tavem-biz-pemi-loku.pages.dev
 0.0.0.0 sp23ct-punel-biz-zarik-mevon.pages.dev
 0.0.0.0 sp25ct11-kavreko-biz-dazvuni.pages.dev
 0.0.0.0 sp25ct11-lazvani-biz-rumkelo.pages.dev
@@ -6951,12 +7013,14 @@
 0.0.0.0 suite-io-trezur.pages.dev
 0.0.0.0 suite-trezor-auth-sso.typedream.app
 0.0.0.0 suite-trezr-hub.onrender.com
+0.0.0.0 suitepages-app.pages.dev
 0.0.0.0 sumitvoid.github.io
 0.0.0.0 summer-rice-37a6.robbiewatkins31.workers.dev
 0.0.0.0 summergames.online
 0.0.0.0 sun7graphicfr.stockagedanslecloud00.workers.dev
 0.0.0.0 sunrisekonto.flazio.com
 0.0.0.0 suntrust-onlinebanking.blogspot.com
+0.0.0.0 suomi.changjingstudio.no
 0.0.0.0 sup-robertgaulin359.pages.dev
 0.0.0.0 super-oferta.lpad.dev
 0.0.0.0 superb-liger-d1eae7.netlify.app
@@ -7105,6 +7169,7 @@
 0.0.0.0 thavexolentarium-1biz1-morquazenthis-xelvadorium.pages.dev
 0.0.0.0 the-fb-meta.github.io
 0.0.0.0 theamazon.vercel.app
+0.0.0.0 themetrolensonline.com
 0.0.0.0 thenfzxszjdc-y6dhwjo1roue-usrkzwkdg-d94e870un.pages.dev
 0.0.0.0 thep-cypto.github.io
 0.0.0.0 thezombieapocolypse.com
@@ -7335,6 +7400,7 @@
 0.0.0.0 uphenxldlogn.gitbook.io
 0.0.0.0 uphllodlogxn.gitbook.io
 0.0.0.0 uphold-advise-xyxkjuo.pages.dev
+0.0.0.0 uphold-frozen.pages.dev
 0.0.0.0 uphold-restricted.pages.dev
 0.0.0.0 uphxldloginm.gitbook.io
 0.0.0.0 upohixdlogens.gitbook.io
@@ -7384,7 +7450,9 @@
 0.0.0.0 v0a96-0o1-ve7a-jwjp5-10-10-2026-aa.pages.dev
 0.0.0.0 v0k7g-59r-l3rx-48klo-12-10-2026-hh.pages.dev
 0.0.0.0 v123q-ewp-kbrl-tarvk-09122026-aa.pages.dev
+0.0.0.0 v2202612458095573439.supersrv.de
 0.0.0.0 v2k6k-p4j-alud-e8bcy-02122026-hh.pages.dev
+0.0.0.0 v2x1m-s0t-boes-tk5ed-19-09-2026-hh.pages.dev
 0.0.0.0 v3h6a-l2l-54ng-1vygl-10122026-aa.pages.dev
 0.0.0.0 v4q7i-t4k-puk3-4ioji-05-10-2026-aa.pages.dev
 0.0.0.0 v5bdw-siv-e1zy-wfdho-04122026-hh.pages.dev
@@ -7740,6 +7808,7 @@
 0.0.0.0 webmail-sanita-toscana-it.vercel.app
 0.0.0.0 webmailbjunfolderwebmailnewinbox5sessionredirecttrueuserin.ubpages.com
 0.0.0.0 webmaillch.codeberg.page
+0.0.0.0 webmailshaw-login247.framer.website
 0.0.0.0 webpage-edge-start-trezo.pages.dev
 0.0.0.0 webproxy.goku8.workers.dev
 0.0.0.0 webs.wbsfulfillment.com
@@ -7883,6 +7952,7 @@
 0.0.0.0 www.5mp.eu
 0.0.0.0 www.66506.cc
 0.0.0.0 www.6s8.aolade.cn
+0.0.0.0 www.738747hfuvhwwwww.weebly.com
 0.0.0.0 www.885399.cc
 0.0.0.0 www.8iwo3n.renter-profile49872381.sbs
 0.0.0.0 www.9ogifterrbxlimiteeds.blogspot.com
@@ -7932,6 +8002,7 @@
 0.0.0.0 www.appleid-verify.cloud
 0.0.0.0 www.apply-here-nu.vercel.app
 0.0.0.0 www.asia-wa.blogspot.com
+0.0.0.0 www.ask-leggerlogin-usa.weebly.com
 0.0.0.0 www.asureindirect.blogspot.com
 0.0.0.0 www.att-customer-service-number.blogspot.com
 0.0.0.0 www.auramarbeachresort.hoteltodoincluido.org
@@ -7947,6 +8018,7 @@
 0.0.0.0 www.bancol-three.vercel.app
 0.0.0.0 www.bankofhartowmiboksd.vercel.app
 0.0.0.0 www.barcelona-facebook.blogspot.com
+0.0.0.0 www.barnestruck-portal.vercel.app
 0.0.0.0 www.basewalletsupport.vercel.app
 0.0.0.0 www.bel.wan.mybluehost.me
 0.0.0.0 www.belepes-telekom-hu.vh22325.vh.net.pl
@@ -7997,6 +8069,7 @@
 0.0.0.0 www.cjyhpndctee.com
 0.0.0.0 www.claimrobux100kfree.blogspot.com
 0.0.0.0 www.client-tangem.com
+0.0.0.0 www.clone-apple-com.vercel.app
 0.0.0.0 www.clone-project-hazel.vercel.app
 0.0.0.0 www.cloud-protection-secure-access.app
 0.0.0.0 www.coinbase-rewards.weebly.com
@@ -8034,6 +8107,7 @@
 0.0.0.0 www.demmocsfubigdssszs.vercel.app
 0.0.0.0 www.demo-bancaria-astro.vercel.app
 0.0.0.0 www.dfghjcvbnm.weebly.com
+0.0.0.0 www.dijitaldenizmobll.vercel.app
 0.0.0.0 www.diwali-wish.family
 0.0.0.0 www.docs.google.arroz.site
 0.0.0.0 www.docsign.cc
@@ -8063,6 +8137,7 @@
 0.0.0.0 www.facebook-247-support.blogspot.com
 0.0.0.0 www.facebook-9.blogspot.com
 0.0.0.0 www.facebook-account-login-page.blogspot.com
+0.0.0.0 www.facebook-account-manager.blogspot.com
 0.0.0.0 www.facebook-ana.blogspot.com
 0.0.0.0 www.facebook-astuces-news.blogspot.com
 0.0.0.0 www.facebook-auto-liker.blogspot.com
@@ -8090,6 +8165,7 @@
 0.0.0.0 www.facebook-pi.blogspot.com
 0.0.0.0 www.facebook-reward.blogspot.com
 0.0.0.0 www.facebook-seven-xi.vercel.app
+0.0.0.0 www.facebook-six-delta.vercel.app
 0.0.0.0 www.facebook-source.blogspot.com
 0.0.0.0 www.facebook-space.blogspot.com
 0.0.0.0 www.facebook-support-secure.vercel.app
@@ -8210,6 +8286,7 @@
 0.0.0.0 www.instagram-2-0-chibokaxavier.vercel.app
 0.0.0.0 www.instagram-account-verify.vercel.app
 0.0.0.0 www.instagram-clone-gules.vercel.app
+0.0.0.0 www.instagram-clone-ivory-eight.vercel.app
 0.0.0.0 www.instagram-clone-simple.vercel.app
 0.0.0.0 www.instagram-demo.blogspot.com
 0.0.0.0 www.instagram-login-account.vercel.app
@@ -8270,6 +8347,7 @@
 0.0.0.0 www.kucoin128.com
 0.0.0.0 www.kucoin522.com
 0.0.0.0 www.kucoin598.com
+0.0.0.0 www.kucoin799.com
 0.0.0.0 www.kucoin800.com
 0.0.0.0 www.kucoinlogin.blogspot.com
 0.0.0.0 www.kucoinrewards.blogspot.com
@@ -8338,6 +8416,7 @@
 0.0.0.0 www.nbpinmed.com
 0.0.0.0 www.neda-facebook.blogspot.com
 0.0.0.0 www.nepbe.com
+0.0.0.0 www.netbiznes-billing.vercel.app
 0.0.0.0 www.netfilx-clone-av.vercel.app
 0.0.0.0 www.netfix-clone.vercel.app
 0.0.0.0 www.netflix-app-u4o2.vercel.app
@@ -8366,6 +8445,7 @@
 0.0.0.0 www.netflix-clone-zeta-swart.vercel.app
 0.0.0.0 www.netflix-clown-blush.vercel.app
 0.0.0.0 www.netflix-col.vercel.app
+0.0.0.0 www.netflix-login.blogspot.com
 0.0.0.0 www.netflix-seven-rose.vercel.app
 0.0.0.0 www.netflix-update.employmentlawyerlongisland.com
 0.0.0.0 www.netflixcasa.vercel.app
@@ -8428,6 +8508,7 @@
 0.0.0.0 www.pvdmcg-arcadawebapps3.vercel.app
 0.0.0.0 www.pvdmcg.vercel.app
 0.0.0.0 www.qbitship.com
+0.0.0.0 www.qbtoit.site
 0.0.0.0 www.qfs-ledgerconnect.com
 0.0.0.0 www.qrcodechimp.page
 0.0.0.0 www.quintavernoxium.com
@@ -8455,6 +8536,7 @@
 0.0.0.0 www.roblox.rw
 0.0.0.0 www.roblox.ss
 0.0.0.0 www.robloxrobuxnewupdssv2.blogspot.com
+0.0.0.0 www.rogerscom.vercel.app
 0.0.0.0 www.rolex86032.com
 0.0.0.0 www.salhoub.lavecchialocanda.eu
 0.0.0.0 www.schwab-guidance-demo.vercel.app
@@ -8466,6 +8548,7 @@
 0.0.0.0 www.servicioatt.com
 0.0.0.0 www.servxflnity435.weebly.com
 0.0.0.0 www.sew237.click
+0.0.0.0 www.sexy-whatsapp.blogspot.com
 0.0.0.0 www.shipflyte.com
 0.0.0.0 www.shopee-2211.blogspot.com
 0.0.0.0 www.shopee-677.blogspot.com
@@ -8497,6 +8580,7 @@
 0.0.0.0 www.snaply-khadir-salims-projects.vercel.app
 0.0.0.0 www.snmsd.top
 0.0.0.0 www.softbanana.online
+0.0.0.0 www.solicitud-de-credito.vercel.app
 0.0.0.0 www.songguotongqu.com
 0.0.0.0 www.spectadminpage.weebly.com
 0.0.0.0 www.spotify-clone-demo1.vercel.app
@@ -8611,6 +8695,7 @@
 0.0.0.0 www.yinkming.top
 0.0.0.0 www.yishenghai.cn
 0.0.0.0 www.yutiyaut.blogspot.com
+0.0.0.0 www.zaenabfansibahagi26.blogspot.com
 0.0.0.0 www.zeta-facebook.blogspot.com
 0.0.0.0 www.zimbra-auth-adm-old.vercel.app
 0.0.0.0 www.zmenghl.com
